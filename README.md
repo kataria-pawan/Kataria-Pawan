@@ -1,26 +1,19 @@
-# Pawan Kataria
+![Pawan Kataria, Power BI Developer with 3 years of experience. Senior living dashboard with fictional data.](./dashboard.svg)
 
-**Data Analyst · Power BI · SQL · Python**
+[**Download interactive report ↓**](https://raw.githubusercontent.com/kataria-pawan/Kataria-Pawan/main/index.html) · [LinkedIn](https://www.linkedin.com/in/katariapawan/) · [Email](mailto:kataria_pawan@outlook.com)
 
-I use SQL and Python to explore customer behavior and sales trends, then build Power BI reports to help people interpret the numbers. I’m also developing my data engineering skills by designing the steps that take source data from spreadsheets to reporting tables.
+Save the HTML file and open it in a browser to filter by facility and explore all three pages. The demo uses fictional data.
 
-[LinkedIn](https://www.linkedin.com/in/katariapawan/) · [kataria_pawan@outlook.com](mailto:kataria_pawan@outlook.com)
+### Industry experience
 
-## Selected work
+**Semiconductors · Current** — I develop Power BI reports for an outsourced semiconductor assembly and test (OSAT) project.
 
-| Project | What I explored | Tools |
-| :--- | :--- | :--- |
-| [Pizza sales dashboard](https://github.com/kataria-pawan/Power-BI-Projects/blob/main/1.%20Pizza_Project.pbix) | When is the restaurant busiest, and which pizzas sell best? A dashboard built from a year of simulated orders. | Power BI |
-| [Five SQL case studies](https://github.com/kataria-pawan/8_week_SQL_Challenge) | How do purchases change around a loyalty signup? Which customers leave after a subscription trial? Each case links directly to the relevant queries. | MySQL |
-| [Electric vehicle sales](https://github.com/kataria-pawan/Analysis_Using_Pandas/blob/main/Electric%20Vehicles%20sales/3.%20Electric%20Sales.ipynb) | How do electric car sales vary by country and year? I filtered International Energy Agency data and built pivot tables to compare markets. | Python, pandas, Jupyter |
+**Senior living** — I built reports on facilities, residents and subscriptions. Row-level security restricted each viewer to their assigned facilities.
 
-## Data engineering · In progress
+### My BI workflow
 
-[**Enterprise data engineering project**](https://github.com/kataria-pawan/enterprise-data-engineering)
+| Prepare | Model | Deliver |
+| --- | --- | --- |
+| SQL Server, Power Query, Python | Semantic models, DAX, row-level security | Power BI Service, gateways, performance tuning, PBIP and CI/CD |
 
-I’m designing a reporting pipeline that uses Excel files in SharePoint to simulate an SAP source. The design separates raw files, staging tables and curated datasets so each transformation can be traced back to its source.
-
-**Current work** · Business requirements, architecture and repository structure  
-**Planned implementation** · Microsoft Fabric, Spark and Delta Lake, with Power BI for reporting
-
-[View the architecture](https://github.com/kataria-pawan/enterprise-data-engineering/blob/fr_sprint01/document_every_records_and_readme_files/docs/architecture/Architecture.md) · [Read the business requirements](https://github.com/kataria-pawan/enterprise-data-engineering/blob/fr_sprint01/document_every_records_and_readme_files/docs/business-requirements/Business_Requirements.md)
+I’m building my data engineering skills in **Microsoft Fabric**, working with pipelines, lakehouses and warehouses that feed semantic models and reports.
