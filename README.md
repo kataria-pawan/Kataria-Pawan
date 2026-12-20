@@ -1,25 +1,26 @@
-<h1 align="center">Hi 👋, I'm Pawan Kataria</h1>
-<h3 align="center">Data Analyst</h3>
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/84115928/142569072-22fdc7ac-5815-4e96-b84d-f918a85d47ec.gif">
+# Pawan Kataria
 
-- 🔭 I’m currently working on **SQL Project**
+**Data Analyst · Power BI · SQL · Python**
 
-- 🌱 I’m currently learning **Statistical Concepts**
+I use SQL and Python to explore customer behavior and sales trends, then build Power BI reports to help people interpret the numbers. I’m also developing my data engineering skills by designing the steps that take source data from spreadsheets to reporting tables.
 
-- 👯 I’m looking to collaborate on **Power BI Projects**
+[LinkedIn](https://www.linkedin.com/in/katariapawan/) · [kataria_pawan@outlook.com](mailto:kataria_pawan@outlook.com)
 
-- 🤝 I’m looking for help with **Machine Learning**
+## Selected work
 
-- 💬 Ask me about **Sql, Power BI, Excel, Python, Snowflake**
+| Project | What I explored | Tools |
+| :--- | :--- | :--- |
+| [Pizza sales dashboard](https://github.com/kataria-pawan/Power-BI-Projects/blob/main/1.%20Pizza_Project.pbix) | When is the restaurant busiest, and which pizzas sell best? A dashboard built from a year of simulated orders. | Power BI |
+| [Five SQL case studies](https://github.com/kataria-pawan/8_week_SQL_Challenge) | How do purchases change around a loyalty signup? Which customers leave after a subscription trial? Each case links directly to the relevant queries. | MySQL |
+| [Electric vehicle sales](https://github.com/kataria-pawan/Analysis_Using_Pandas/blob/main/Electric%20Vehicles%20sales/3.%20Electric%20Sales.ipynb) | How do electric car sales vary by country and year? I filtered International Energy Agency data and built pivot tables to compare markets. | Python, pandas, Jupyter |
 
-- 📫 How to reach me **kataria_pawan@outlook.com**
+## Data engineering · In progress
 
-- ⚡ Fun fact **I have a sweet tooth.**
+[**Enterprise data engineering project**](https://github.com/kataria-pawan/enterprise-data-engineering)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/katariapawan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="katariapawan" height="30" width="40" /></a>
-</p>
+I’m designing a reporting pipeline that uses Excel files in SharePoint to simulate an SAP source. The design separates raw files, staging tables and curated datasets so each transformation can be traced back to its source.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+**Current work** · Business requirements, architecture and repository structure  
+**Planned implementation** · Microsoft Fabric, Spark and Delta Lake, with Power BI for reporting
+
+[View the architecture](https://github.com/kataria-pawan/enterprise-data-engineering/blob/fr_sprint01/document_every_records_and_readme_files/docs/architecture/Architecture.md) · [Read the business requirements](https://github.com/kataria-pawan/enterprise-data-engineering/blob/fr_sprint01/document_every_records_and_readme_files/docs/business-requirements/Business_Requirements.md)
