@@ -1,12 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 510" width="960" height="510">
-<defs><linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#165568"/><stop offset=".54" stop-color="#09192b"/><stop offset="1" stop-color="#303665"/></linearGradient><linearGradient id="a" x2="0" y2="1"><stop stop-color="#73ebd5" stop-opacity=".38"/><stop offset="1" stop-color="#73ebd5" stop-opacity="0"/></linearGradient></defs>
-<rect width="960" height="510" rx="24" fill="url(#bg)"/><rect x="26" y="114" width="908" height="370" rx="22" fill="white" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".25"/>
-<g font-family="Segoe UI, Arial, sans-serif" fill="#eefaff" font-size="17">
-<text x="48" y="43" fill="#ffda71" font-size="15" letter-spacing="2">POWER BI DEVELOPER  /  3 YEARS OF EXPERIENCE</text>
-<text x="46" y="88" font-weight="700" font-size="40">Pawan Kataria</text><text x="910" y="84" text-anchor="end">SQL Server   ·   Data modelling   ·   Microsoft Fabric</text>
-<text x="52" y="157" font-size="24" font-weight="bold">Senior living overview</text><text x="905" y="155" text-anchor="end" fill="#ffda71">Report demo  /  Fictional data</text>
-<text x="52" y="199" fill="#c2d5e3">Facilities</text><text x="52" y="236" font-size="31" font-weight="bold">3</text><text x="275" y="199" fill="#c2d5e3">June residents</text><text x="275" y="236" font-size="31" font-weight="bold">840</text><text x="498" y="199" fill="#c2d5e3">Change since May</text><text x="498" y="236" font-size="31" font-weight="bold">+17</text><text x="721" y="199" fill="#c2d5e3">Plans</text><text x="721" y="236" font-size="31" font-weight="bold">3</text>
-<path d="M52 257H905" stroke="white" opacity=".18"/><text x="52" y="291">Residents by month</text><text x="584" y="291">June subscription mix</text>
-<path d="M74 412L162 388 250 381 338 358 426 333 514 319V433H74Z" fill="url(#a)"/><path d="M74 412L162 388 250 381 338 358 426 333 514 319" fill="none" stroke="#75ebd3" stroke-width="3"/>
-<g text-anchor="middle" transform="translate(74,0)"><circle cy="412" r="4" fill="#75ebd3"/><text y="401">730</text><text y="459">Jan</text></g><g text-anchor="middle" transform="translate(162,0)"><circle cy="388" r="4" fill="#75ebd3"/><text y="381">758</text><text y="459">Feb</text></g><g text-anchor="middle" transform="translate(250,0)"><circle cy="381" r="4" fill="#75ebd3"/><text y="368">767</text><text y="459">Mar</text></g><g text-anchor="middle" transform="translate(338,0)"><circle cy="358" r="4" fill="#75ebd3"/><text y="351">794</text><text y="459">Apr</text></g><g text-anchor="middle" transform="translate(426,0)"><circle cy="333" r="4" fill="#75ebd3"/><text y="325">823</text><text y="459">May</text></g><g text-anchor="middle" transform="translate(514,0)"><circle cy="319" r="4" fill="#75ebd3"/><text y="308">840</text><text y="459">Jun</text></g>
-<rect x="584" y="319" width="138" height="28" fill="#75ebd3"/><text x="584" y="385" fill="#75ebd3">●  Essential</text><text x="905" text-anchor="end" y="385">360 · 42.9%</text><rect x="722" y="319" width="121" height="28" fill="#9aafff"/><text x="584" y="419" fill="#b1c1ff">●  Plus</text><text x="905" text-anchor="end" y="419">317 · 37.7%</text><rect x="843" y="319" width="62" height="28" fill="#ffda71"/><text x="584" y="453" fill="#ffda71">●  Premium</text><text x="905" text-anchor="end" y="453">163 · 19.4%</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="824" viewBox="0 0 1060 824" role="img" aria-labelledby="title desc">
+<title id="title">Pawan Kataria | Power BI Developer</title><desc id="desc">Three years of experience. From SQL Server through semantic modelling to Power BI deployment. Projects in semiconductor manufacturing and senior living.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2=".7"><stop stop-color="#0e4050"/><stop offset=".5" stop-color="#09192c"/><stop offset="1" stop-color="#24294e"/></linearGradient>
+<linearGradient id="glass" x2=".7" y2="1"><stop stop-color="white" stop-opacity=".115"/><stop offset="1" stop-color="white" stop-opacity=".018"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#47dbc1" stop-opacity=".21"/><stop offset="1" stop-color="#47dbc1" stop-opacity="0"/></radialGradient>
+<linearGradient id="line"><stop stop-color="#72dcff"/><stop offset=".5" stop-color="#70eed1"/><stop offset="1" stop-color="#ffd471"/></linearGradient>
+<style>text{font-family:'Segoe UI',Arial,sans-serif;fill:#f3f8ff;font-size:18px}.muted{fill:#c5d5e6}.cap{font-size:14px;font-weight:700;letter-spacing:2px;fill:#88e8db}.head{font-size:24px;font-weight:650}.gold{fill:#ffda75}.rule{stroke:#c3e2ff;stroke-opacity:.2}.icon{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}</style>
+</defs>
+<rect width="1060" height="824" rx="28" fill="url(#bg)"/>
+<ellipse cx="810" cy="130" rx="248" ry="130" fill="url(#light)"/>
+<text x="48" y="55" class="cap gold">POWER BI DEVELOPER</text>
+<text x="45" y="116" style="font-size:56px;font-weight:700;letter-spacing:-2px">Pawan Kataria</text>
+<text x="48" y="158" class="muted" style="font-size:21px">I build Power BI reports from source data through deployment.</text>
+<g transform="translate(804 36)"><path d="M0 96V68M23 96V47M46 96V18" stroke="#ffda75" stroke-width="15" stroke-linecap="round"/><text x="78" y="60" style="font-size:36px;font-weight:700">3 years</text><text x="78" y="89" class="muted">of experience</text></g>
+<rect x="30" y="190" width="1000" height="282" rx="22" fill="url(#glass)" stroke="#c5e6ff" stroke-opacity=".25"/>
+<text x="55" y="232" class="head">How I deliver a Power BI report</text>
+<path d="M150 303H910" stroke="url(#line)" stroke-width="2"/>
+<path d="M268 297l7 6-7 6m247-12 7 6-7 6m247-12 7 6-7 6" fill="none" stroke="#c2f3ef" stroke-width="2.5"/>
+<g fill="#10283c" stroke-width="1.6"><circle cx="150" cy="303" r="38" stroke="#7ad9ff"/><circle cx="400" cy="303" r="38" stroke="#79eada"/><circle cx="650" cy="303" r="38" stroke="#8be7bd"/><circle cx="900" cy="303" r="38" stroke="#ffda75"/></g>
+<g class="icon" color="#7ad9ff" transform="translate(150 303)"><ellipse cy="-13" rx="17" ry="6"/><path d="M-17-13V13C-17 21 17 21 17 13V-13M-17 0C-17 8 17 8 17 0"/></g>
+<g class="icon" color="#79eada" transform="translate(400 303)"><rect x="-9" y="-20" width="18" height="12" rx="2"/><path d="M0-8V1H-14V8M0 1H14V8"/><rect x="-21" y="8" width="14" height="11" rx="2"/><rect x="7" y="8" width="14" height="11" rx="2"/></g>
+<g class="icon" color="#8be7bd" transform="translate(650 303)"><rect x="-21" y="-17" width="42" height="34" rx="4"/><path d="M-21-8H21M-12 10V4M-4 10V-1M4 10V5M12 10V-3" stroke-width="3"/></g>
+<g class="icon" color="#ffda75" transform="translate(900 303)"><path d="M0 9V-19M-10-9L0-19 10-9M-18 5V17H18V5"/></g>
+<g text-anchor="middle">
+<g class="head"><text x="150" y="378" class="head">Prepare</text><text x="400" y="378" class="head">Model</text><text x="650" y="378" class="head">Design</text><text x="900" y="378" class="head">Deploy</text></g>
+<text class="muted" x="150" y="411">SQL Server<tspan x="150" dy="26">Power Query</tspan></text>
+<text class="muted" x="400" y="411">Semantic models<tspan x="400" dy="26">DAX measures</tspan></text>
+<text class="muted" x="650" y="411">KPI dashboards<tspan x="650" dy="26">Performance tuning</tspan></text>
+<text class="muted" x="900" y="411">Power BI Service<tspan x="900" dy="26">PBIP · CI/CD · Gateways</tspan></text></g>
+<text x="48" y="522" class="head">Industry projects</text>
+<path class="rule" d="M263 515H1012M530 552V700"/>
+<g class="icon" color="#ffda75" transform="translate(72 580)"><rect x="-17" y="-17" width="34" height="34" rx="4"/><rect x="-9" y="-9" width="18" height="18"/><path d="M-9-23v6M0-23v6M9-23v6M-9 17v6M0 17v6M9 17v6M-23-9h6M-23 0h6M-23 9h6M17-9h6M17 0h6M17 9h6"/></g>
+<text x="114" y="565" class="cap gold">CURRENT</text><text x="114" y="596" class="head">Semiconductor manufacturing</text>
+<text x="48" y="638" class="muted">I build Power BI reports for a project in<tspan x="48" dy="27">outsourced semiconductor assembly</tspan><tspan x="48" dy="27">and test (OSAT).</tspan></text>
+<g class="icon" color="#88e8db" transform="translate(587 580)"><path d="M-23-2L0-22 23-2M-17-6V20H17V-6M-7 5H7M0-2V12"/></g>
+<text x="630" y="565" class="cap">PREVIOUS</text><text x="630" y="596" class="head">Senior living &amp; healthcare</text>
+<text x="564" y="638" class="muted">I reported on facilities, residents and plans.<tspan x="564" dy="27">Row-level security limited each viewer’s</tspan><tspan x="564" dy="27">access to their assigned facilities.</tspan></text>
+<rect x="30" y="727" width="1000" height="76" rx="16" fill="url(#glass)"/>
+<text x="50" y="757" class="cap">DEVELOPING MY DATA ENGINEERING SKILLS</text>
+<text x="50" y="785">Microsoft Fabric · Pipelines · Lakehouses · Warehouses</text>
+<path class="rule" d="M793 744V787"/><text x="824" y="757" class="cap">ADDITIONAL SKILL</text><text x="824" y="785">Python</text>
+</svg>
+
+
