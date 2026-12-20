@@ -1,19 +1,7 @@
-![Pawan Kataria, Power BI Developer with 3 years of experience. Senior living dashboard with fictional data.](./dashboard.svg)
+![Pawan Kataria | Power BI Developer with three years of experience in semiconductor manufacturing and senior living. SQL Server, Power Query, DAX, semantic models, Power BI Service and CI/CD.](./dashboard.svg)
 
-[**Download interactive report ↓**](https://raw.githubusercontent.com/kataria-pawan/Kataria-Pawan/main/index.html) · [LinkedIn](https://www.linkedin.com/in/katariapawan/) · [Email](mailto:kataria_pawan@outlook.com)
+[LinkedIn](https://www.linkedin.com/in/katariapawan/) · [Email](mailto:kataria_pawan@outlook.com)
 
-Save the HTML file and open it in a browser to filter by facility and explore all three pages. The demo uses fictional data.
+### Featured project · Senior living dashboard
 
-### Industry experience
-
-**Semiconductors · Current** — I develop Power BI reports for an outsourced semiconductor assembly and test (OSAT) project.
-
-**Senior living** — I built reports on facilities, residents and subscriptions. Row-level security restricted each viewer to their assigned facilities.
-
-### My BI workflow
-
-| Prepare | Model | Deliver |
-| --- | --- | --- |
-| SQL Server, Power Query, Python | Semantic models, DAX, row-level security | Power BI Service, gateways, performance tuning, PBIP and CI/CD |
-
-I’m building my data engineering skills in **Microsoft Fabric**, working with pipelines, lakehouses and warehouses that feed semantic models and reports.
+[Download the interactive report](https://raw.githubusercontent.com/kataria-pawan/Kataria-Pawan/main/index.html) and open it in a browser to explore resident trends and subscription plans by facility. All figures are fictional.
